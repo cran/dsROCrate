@@ -9,7 +9,7 @@ SERVER <- "https://opal-demo.obiba.org"
 
 # The examples need OBiBa's public Opal demo server. If it cannot be reached
 # (e.g., when building offline), the code is shown but not run.
-demo_available <- local({
+demo <- local({
   old <- options(timeout = 5)
   on.exit(options(old))
   tryCatch(
@@ -22,7 +22,7 @@ demo_available <- local({
     warning = function(w) FALSE
   )
 })
-knitr::opts_chunk$set(eval = demo_available)
+knitr::opts_chunk$set(eval = demo)
 
 # the DataSHIELD client packages are only needed to generate some activity
 ds_clients_available <- all(
@@ -77,7 +77,7 @@ crate <- con |>
 
 crate_summary(crate)
 
-## ----activity, eval = demo_available && ds_clients_available, results = "hide"----
+## ----activity, eval = demo && ds_clients_available, results = "hide"----------
 # registers the OpalDriver class in the current session
 DSOpal::Opal()
 
@@ -139,7 +139,7 @@ dir.create(tmp_path_bag, showWarnings = FALSE)
 path_to_rocrate_bag <- crate |>
   rocrateR::bag_rocrate(path = tmp_path_bag, overwrite = TRUE)
 
-## ----unbag, eval = demo_available && requireNamespace("fs", quietly = TRUE)----
+## ----unbag, eval = demo && requireNamespace("fs", quietly = TRUE)-------------
 path_to_rocrate_bag |>
   rocrateR::unbag_rocrate(
     output = file.path(tmp_path_bag, "ROC"),

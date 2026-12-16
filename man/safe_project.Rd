@@ -10,7 +10,7 @@
 \source{
 \itemize{
 \item Research Data Scotland, 2025. "What is the Five Safes framework?".
-\url{https://www.researchdata.scot/engage-and-learn/data-explainers/what-is-the-five-safes-framework/}
+\url{https://www.researchdata.scot/engage-and-learn/data-explainers/}
 }
 }
 \usage{
@@ -33,15 +33,15 @@ safe_project(x, ...)
 \method{safe_project}{character}(
   x,
   ...,
-  profile = attr(x, "profile"),
-  project = attr(x, "project"),
   asset_id_suffix = "#asset:",
   project_id_suffix = "#project:",
-  connection = attr(x, "connection"),
-  path = attr(x, "path"),
-  resources = attr(x, "resources"),
-  tables = attr(x, "tables"),
-  user = attr(x, "user")
+  connection = NULL,
+  path = NULL,
+  profile = "default",
+  project = NULL,
+  resources = NULL,
+  tables = NULL,
+  user = NULL
 )
 
 \method{safe_project}{opal}(
@@ -61,15 +61,15 @@ safe_project(x, ...)
 \method{safe_project}{rocrate}(
   x,
   ...,
-  profile = attr(x, "profile"),
-  project = attr(x, "project"),
   asset_id_suffix = "#asset:",
   project_id_suffix = "#project:",
-  connection = attr(x, "connection"),
-  path = attr(x, "path"),
-  resources = attr(x, "resources"),
-  tables = attr(x, "tables"),
-  user = attr(x, "user")
+  connection = get_crate_context(x, "connection"),
+  path = get_crate_context(x, "path"),
+  profile = get_crate_context(x, "profile"),
+  project = get_crate_context(x, "project"),
+  resources = get_crate_context(x, "resources"),
+  tables = get_crate_context(x, "tables"),
+  user = get_crate_context(x, "user")
 )
 }
 \arguments{
@@ -129,4 +129,11 @@ of their project, including how the data will be used and what outputs will
 be achieved. This allows data providers to make an informed decision about
 whether they are comfortable preparing data for the researcher to use for
 ethical purposes serving a public good.
+
+A user is a member of the project when they hold a direct user permission on
+the project, or on any of the audited tables or resources (all of them, if
+\code{tables} and \code{resources} are not given). Permissions granted through groups
+are not expanded. This definition is also used by \code{\link[=safe_people]{safe_people()}}, so the
+order in which both functions are called does not change who is linked to
+the project.
 }

@@ -171,3 +171,100 @@ test_that("load_content works end-to-end with real RO-Crate structure", {
   expect_s3_class(ent2$content[[1]], "data.frame")
   expect_equal(ent2$content[[1]]$x, 42)
 })
+
+# RO-Crate root next to a file that must not be read
+local_crate_with_secret <- function(.env = parent.frame()) {
+  base <- withr::local_tempdir(.local_envir = .env)
+  root <- file.path(base, "crate")
+  dir.create(root)
+  writeLines("secret", file.path(base, "secret.txt"))
+  list(root = root, secret = file.path(base, "secret.txt"))
+}
+
+file_crate <- function(id) {
+  rocrateR::rocrate_5s() |>
+    rocrateR::add_entity(
+      rocrateR::entity(id = id, type = "File", encodingFormat = "text/plain")
+    )
+}
+
+file_content <- function(rocrate, id) {
+  rocrateR::get_entity(rocrate, id = id)[[1]]$content
+}
+
+test_that("load_content reads relative paths inside the RO-Crate", {
+  paths <- local_crate_with_secret()
+  dir.create(file.path(paths$root, "logs"))
+  writeLines("ok", file.path(paths$root, "logs", "a.txt"))
+
+  for (id in c("logs/a.txt", "./logs/a.txt")) {
+    roc <- load_content(file_crate(id), paths$root)
+    expect_equal(file_content(roc, id)[[1]], "ok")
+  }
+})
+
+test_that("load_content rejects paths with `..`", {
+  paths <- local_crate_with_secret()
+  dir.create(file.path(paths$root, "logs"))
+
+  for (id in c("../secret.txt", "logs/../../secret.txt", "..\\secret.txt")) {
+    expect_warning(
+      roc <- load_content(file_crate(id), paths$root),
+      "paths with `..` are not allowed"
+    )
+    expect_null(file_content(roc, id))
+  }
+})
+
+test_that("load_content rejects absolute paths", {
+  paths <- local_crate_with_secret()
+
+  for (id in c(paths$secret, "~/secret.txt", "C:/secret.txt")) {
+    expect_warning(
+      roc <- load_content(file_crate(id), paths$root),
+      "absolute paths are not allowed"
+    )
+    expect_null(file_content(roc, id))
+  }
+})
+
+test_that("load_content rejects symlinks pointing outside the RO-Crate", {
+  skip_on_os("windows")
+  paths <- local_crate_with_secret()
+  file.symlink(paths$secret, file.path(paths$root, "link.txt"))
+  file.symlink(dirname(paths$secret), file.path(paths$root, "up"))
+
+  for (id in c("link.txt", "up/secret.txt")) {
+    expect_warning(
+      roc <- load_content(file_crate(id), paths$root),
+      "outside the RO-Crate"
+    )
+    expect_null(file_content(roc, id))
+  }
+})
+
+test_that("load_content silently skips missing files, directories and URLs", {
+  paths <- local_crate_with_secret()
+  dir.create(file.path(paths$root, "logs"))
+
+  for (id in c("missing.txt", "logs", "https://example.org/a.txt")) {
+    expect_silent(roc <- load_content(file_crate(id), paths$root))
+    expect_null(file_content(roc, id))
+  }
+})
+
+test_that("load_content limits the file size and does not decompress", {
+  paths <- local_crate_with_secret()
+  writeLines(strrep("a", 100), file.path(paths$root, "big.txt"))
+  expect_warning(
+    roc <- load_content(file_crate("big.txt"), paths$root, max_file_size = 10),
+    "larger than"
+  )
+  expect_null(file_content(roc, "big.txt"))
+
+  con <- gzfile(file.path(paths$root, "a.txt"), "w")
+  writeLines(rep("bomb", 1000), con)
+  close(con)
+  roc <- load_content(file_crate("a.txt"), paths$root)
+  expect_false("bomb" %in% unlist(file_content(roc, "a.txt")))
+})

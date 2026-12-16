@@ -13,7 +13,8 @@
 #' @param set_author Boolean flag to indicate if the current user should be
 #'     set as the author of the RO-Crate.
 #' @param set_project Boolean flag to indicate if any `Project` entities found
-#'     in `x` should be linked to the Safe People entity.
+#'     in `x` should be linked to the Safe People entity, when the user is a
+#'     member of the project (see the details in [safe_project()]).
 #' @inheritParams init
 #'
 #' @returns Updated RO-Crate object with Safe People information.
@@ -22,7 +23,7 @@
 #' @source
 #' \itemize{
 #'  \item Research Data Scotland, 2025. "What is the Five Safes framework?".
-#'  <https://www.researchdata.scot/engage-and-learn/data-explainers/what-is-the-five-safes-framework/>
+#'  <https://www.researchdata.scot/engage-and-learn/data-explainers/>
 #' }
 safe_people <- function(x, ...) {
   UseMethod("safe_people")
@@ -31,19 +32,13 @@ safe_people <- function(x, ...) {
 # @rdname safe_people
 #' @export
 safe_people.default <- function(x, ...) {
-  stop(
-    "Unknown class, please try either a file path or",
-    " an object with `rocrate` class!"
-  )
+  s3_method_not_available("safe_people", class = class(x))
 }
 
 #' @rdname safe_people
 #' @export
 safe_people.ArmadilloCredentials <- function(x, ...) {
-  stop(
-    "`safe_people()` for the Armadillo backend is not currently implemented!",
-    call. = FALSE
-  )
+  s3_method_not_implemented("safe_people", backend = "Armadillo")
 }
 
 #' @rdname safe_people
@@ -51,16 +46,16 @@ safe_people.ArmadilloCredentials <- function(x, ...) {
 safe_people.character <- function(
   x,
   ...,
-  user = attr(x, "user"),
-  user_id_suffix = "#person:",
   set_author = TRUE,
   set_project = TRUE,
-  connection = attr(x, "connection"),
-  path = attr(x, "path"),
-  profile = attr(x, "profile"),
-  project = attr(x, "project"),
-  resources = attr(x, "resources"),
-  tables = attr(x, "tables")
+  user_id_suffix = "#person:",
+  connection = NULL,
+  path = NULL,
+  profile = "default",
+  project = NULL,
+  resources = NULL,
+  tables = NULL,
+  user = NULL
 ) {
   # attempt loading the RO-Crate
   rocrate <- rocrateR::load_rocrate(x)
@@ -98,7 +93,7 @@ safe_people.opal <- function(
   tables = NULL
 ) {
   # validate backend
-  validate_backend(x, ...)
+  validate_backend(x, ..., rocrate = rocrate)
 
   # attempt to retrieve project entity
   project_id <- id_hash("#project:", project)
@@ -162,9 +157,18 @@ safe_people.opal <- function(
   }
 
   # add membership information, if Safe Project was found and set_project = TRUE
+  context <- NULL
   if (length(safe_project_entity) && set_project) {
-    user_entity$memberOf <- safe_project_entity |>
-      lapply(\(x) list(`@id` = x[["@id"]]))
+    # the users with access to the project, as in `safe_project()`: the
+    # permissions are shared with the other safe_*() functions
+    context <- get_project_context(x, project, rocrate)
+    members <- project_context_members(context, tables, resources)
+    project_users <- unique(members$subject[members$type == "user"])
+
+    if (any(user_entity$name %in% project_users)) {
+      user_entity$memberOf <- safe_project_entity |>
+        lapply(\(x) list(`@id` = x[["@id"]]))
+    }
   }
 
   # add user to the RO-Crate
@@ -182,17 +186,24 @@ safe_people.opal <- function(
       )
   }
 
-  # attach input arguments as attributes
-  attr(rocrate, "connection") <- x
-  attr(rocrate, "path") <- path
-  attr(rocrate, "profile") <- profile
-  attr(rocrate, "project") <- project
-  attr(rocrate, "resources") <- resources
-  attr(rocrate, "tables") <- tables
-  attr(rocrate, "user") <- user
+  # share the requests about the project with the other safe_*() functions
+  if (!is.null(context)) {
+    rocrate <- rocrate |>
+      set_project_context(context)
+  }
 
-  # return RO-Crate with the new entity
-  return(rocrate)
+  # attach input arguments as attributes and return RO-Crate
+  rocrate |>
+    set_crate_context(
+      connection = x,
+      path = path,
+      profile = profile,
+      project = project,
+      resources = resources,
+      tables = tables,
+      user = user,
+      validated = TRUE
+    )
 }
 
 #' @rdname safe_people
@@ -200,16 +211,16 @@ safe_people.opal <- function(
 safe_people.rocrate <- function(
   x,
   ...,
-  user = attr(x, "user"),
-  user_id_suffix = "#person:",
   set_author = TRUE,
   set_project = TRUE,
-  connection = attr(x, "connection"),
-  path = attr(x, "path"),
-  profile = attr(x, "profile"),
-  project = attr(x, "project"),
-  resources = attr(x, "resources"),
-  tables = attr(x, "tables")
+  user_id_suffix = "#person:",
+  connection = get_crate_context(x, "connection"),
+  path = get_crate_context(x, "path"),
+  profile = get_crate_context(x, "profile"),
+  project = get_crate_context(x, "project"),
+  resources = get_crate_context(x, "resources"),
+  tables = get_crate_context(x, "tables"),
+  user = get_crate_context(x, "user")
 ) {
   # check if the connection was given
   if (is.null(connection)) {

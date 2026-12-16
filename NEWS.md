@@ -1,3 +1,147 @@
+# dsROCrate 0.3.0
+
+## Breaking changes
+
+* `safe_project()` and `safe_people()` now link a user to the project if they
+  have permissions on the project or on any of the audited tables and
+  resources, so audits of the same server can produce different RO-Crates than
+  in 0.2.4 (see Changes).
+* `report()` no longer has the unused `diag_width` and `diag_height` arguments.
+* `DSMolgenisArmadillo` moved from `Imports` to `Suggests`: install it
+  separately to use the Armadillo backend (see Changes).
+* Safe Output: the `table` of each function call has a new shape (see Changes).
+* The `safe_*()` methods for a path to an RO-Crate have new defaults (see
+  Changes).
+
+## Security
+
+* `report()` could read files outside the RO-Crate. The files referenced by the
+  RO-Crate were read without checking where they were, so a crafted RO-Crate
+  (e.g., with `../` in the `@id` of a `File` entity) could make `report()` load
+  other files on the machine and include their content in the report. Only
+  files inside the RO-Crate are read now: absolute paths, paths with `..` and
+  symbolic links pointing outside the RO-Crate are skipped with a warning.
+  Files larger than 10 MB are also skipped (see the `dsROCrate.max_file_size`
+  option), and files are read as they are, without transparent decompression.
+  If you used earlier versions to report on RO-Crates from sources you do not
+  trust, check that the reports do not contain unexpected content.
+* `report()` no longer deletes a directory given as `filepath` when
+  `overwrite = TRUE`; it now fails. An existing report is only replaced once the
+  new one has been written.
+* `report()` now escapes the values taken from an RO-Crate in tables and server
+  headings, so they cannot add HTML, LaTeX or Markdown (e.g., images embedding
+  local files) to the report.
+
+## Bug fixes
+
+* Restored the internal `%||%` helper, removed in 0.2.4. Base R only provides
+  `%||%` from 4.4.0, so the Opal workflow failed on R 4.1 to 4.3. Tables and
+  resources without a description get the fallback description again (it had
+  become an empty string).
+* Fixed `dateCreated`/`dateModified` of tables and resources being shifted by
+  the local UTC offset.
+* `dateModified` of the `safe_output()` entities is now a UTC string, and the
+  time stamps in the log file names use UTC.
+* `report()` for a list of RO-Crates failed when none of them had permissions on
+  the tables, and left the servers without permissions out of the overview when
+  others had some. These servers are now included, with an empty access level.
+* `report()` for a path to an RO-Crate (its directory or its
+  `ro-crate-metadata.json` file) now loads the files it references (e.g., the
+  logs and mappings), so the Safe Output details are included in the report.
+* `report()` for a list of RO-Crates now checks the file path like it does for a
+  single RO-Crate: it no longer overwrites an existing file unless
+  `overwrite = TRUE`.
+* `report()` for a list of RO-Crates now names each server without a name
+  `server_X`, where `X` is the position of the server in the list. Before, this
+  only happened if none of the servers had a name.
+* `report()` now escapes the special characters of the `title` in the YAML
+  header of the report.
+* The error shown when the directory of the report does not exist now has the
+  missing spaces in the suggested command.
+* The `as_tibble()` method for `safe_symbol` objects is now registered as an S3
+  method (it was defined but not exported, so it was not dispatched).
+
+## Changes
+
+* Errors for unsupported classes and not yet implemented backends are now
+  consistent across `audit()`, `check_permissions()`, `init()`, `report()` and
+  the `safe_*()` functions.
+* `report()`: the date in the report header is now in UTC.
+* `report()` returns the same list of data frames (Safe People, Project, Data,
+  etc.) whether or not the report is rendered.
+* `report()` for a list of RO-Crates returns the Safe Project table as
+  `safe_project`, like it does for a single RO-Crate (`safe_project_tbl` is kept
+  for now).
+* `report()` for a list of RO-Crates now validates all the RO-Crates before
+  stopping, so the error covers every invalid input instead of the first one.
+* `safe_project()` links a user to the project if they have permissions on the
+  project or on any of the audited tables and resources. Before, only the
+  permissions on the project were considered, so users with access to the tables
+  only (the usual setup for DataSHIELD users) were not linked to the project.
+* `safe_people()` uses the same definition of project member as `safe_project()`
+  when it finds a Project in the RO-Crate (`set_project = TRUE`). Before, it
+  linked the user to the project without checking their permissions, so who was
+  linked to the project depended on which of the two functions was called first.
+* `safe_project()` and `safe_data()` share the requests about the project (if it
+  exists, its tables and resources, and their permissions) through the
+  RO-Crate. The shared requests last as long as the RO-Crate: run `init()` again
+  to refresh them.
+* `DSMolgenisArmadillo` moved from `Imports` to `Suggests`, so it is no longer
+  installed with the package. `armadillo_login()` and `safe_project()` for the
+  Armadillo backend now stop with a clear message if `DSMolgenisArmadillo` or
+  `MolgenisArmadillo` are not installed.
+* `safe_data()`, `safe_output()`, `safe_people()`, `safe_project()` and
+  `safe_setting()` for a path to an RO-Crate no longer read their defaults from
+  the attributes of the path: `profile` defaults to `"default"` and `connection`,
+  `path`, `project`, `resources`, `tables` and `user` to `NULL`.
+* Safe Output: the `table` of each function call now lists only the tables
+  referenced by the arguments of the call (one vector per call), instead of one
+  value per argument with `NA` for the arguments that are not tables.
+* Set the minimum versions of `{dplyr}` (1.1.0) and `{purrr}` (1.0.0), so the
+  functions used across the package are available (e.g., `dplyr::pick()`).
+
+## Documentation
+
+* `report()` now describes what the report contains, the files it generates or
+  renders and the list it returns invisibly, and links to the Five Safes
+  framework.
+* The links to the Five Safes framework and data de-identification explainers
+  in the `safe_*()` functions now point to the Research Data Scotland data
+  explainers page.
+* `?safe_people` refers to `?safe_project` for the definition of project member.
+* The "Building crates" vignette describes how project members are defined.
+
+## Internal changes
+
+* The requests about a project (if it exists, and its tables and resources) are
+  made once and shared by `safe_project()` and `safe_data()` through the
+  RO-Crate, instead of once per function. For `init() |> safe_project() |>
+  safe_data()` this means 1 request to check the project (was 5) and 1 to list
+  its tables and resources (was 2 each). The permissions on the project, tables
+  and resources are requested once too, and used by `safe_project()`, to get the
+  project members, and `safe_data()`, to create the permission entities (the
+  permissions of the audited tables used to be requested by both).
+* Added `backend_can_audit()`, replacing `is_admin_con()` and `is_audit_con()`:
+  checking that a connection can audit now takes 1 request instead of 4.
+* `validate_backend()` skips the checks when the RO-Crate was already validated
+  for the same connection, so `audit()` and `init() |> safe_*()` validate once.
+* Added `backend_name()`, `backend_validated()`, `backend_project_members()`,
+  `get_crate_context()`, `set_crate_context()` and shared error helpers. The
+  connection and the Five Safes details are read and written through the crate
+  context helpers instead of directly through the RO-Crate attributes.
+* Removed the `extract_safe_data()`, `extract_safe_output()`,
+  `extract_safe_people()`, `extract_safe_project()` and
+  `extract_safe_setting()` methods for Opal connections (the methods for
+  RO-Crates are kept).
+* Code style clean-up (e.g., unnecessary `return()` calls, quotes, long lines)
+  and shorter names for some internal helpers.
+* `report()` for a list of RO-Crates reuses the code of the report for a single
+  RO-Crate: the tables of each RO-Crate are extracted once (they used to be
+  extracted by a full report of each RO-Crate, which also built a diagram and
+  wrote a file each time), and the overview of the servers is the combination
+  of the overview of each RO-Crate. For a list of 2 RO-Crates, 1 diagram is
+  built (was 3) and 2 RO-Crates are written in the report (was 4).
+
 # dsROCrate 0.2.4
 
 ## Bug fixes
@@ -23,6 +167,9 @@
 * `audit()` and `extract_safe_project()` (opal method) now read project names
   with `$name`, so they work whether `backend_projects()` returns a data frame
   or a tibble.
+* Update the handling of server names that are missing, automatically assign 
+  `'server_X`', where `X` is the position number of the server. Previously,
+  only if all the names were missing this will be handled.
 
 ## Changes
 
@@ -60,6 +207,8 @@
   removed from the `profile` argument, and stray formatting in the `audit()`
   documentation was fixed.
 * Updated spell-check `WORDLIST`.
+* Update the description for report, now including the files generated/rendered 
+  and description of the list returned invisibly.
 
 ## Internal Changes
 

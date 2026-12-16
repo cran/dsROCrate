@@ -1604,8 +1604,8 @@ the project (and, if given, the user and tables) must exist in each of
 them.</p>
 <div class="sourceCode" id="cb3"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" tabindex="-1"></a>study_audit <span class="ot">&lt;-</span> cons <span class="sc">|&gt;</span></span>
 <span id="cb3-2"><a href="#cb3-2" tabindex="-1"></a>  <span class="fu">audit</span>(<span class="at">project =</span> <span class="st">&quot;CNSIM&quot;</span>, <span class="at">tables =</span> <span class="st">&quot;CNSIM1&quot;</span>, <span class="at">user =</span> <span class="st">&quot;dsuser&quot;</span>)</span>
-<span id="cb3-3"><a href="#cb3-3" tabindex="-1"></a><span class="co">#&gt;  Found 179 records... Imported 179 records. Simplifying...</span></span>
-<span id="cb3-4"><a href="#cb3-4" tabindex="-1"></a><span class="co">#&gt;  Found 179 records... Imported 179 records. Simplifying...</span></span>
+<span id="cb3-3"><a href="#cb3-3" tabindex="-1"></a><span class="co">#&gt;  Found 434 records... Imported 434 records. Simplifying...</span></span>
+<span id="cb3-4"><a href="#cb3-4" tabindex="-1"></a><span class="co">#&gt;  Found 434 records... Imported 434 records. Simplifying...</span></span>
 <span id="cb3-5"><a href="#cb3-5" tabindex="-1"></a></span>
 <span id="cb3-6"><a href="#cb3-6" tabindex="-1"></a><span class="co"># one RO-Crate per site</span></span>
 <span id="cb3-7"><a href="#cb3-7" tabindex="-1"></a><span class="fu">names</span>(study_audit)</span>
@@ -1630,7 +1630,7 @@ them.</p>
 <span id="cb3-26"><a href="#cb3-26" tabindex="-1"></a><span class="co">#&gt;       &quot;@type&quot;: &quot;Dataset&quot;,</span></span>
 <span id="cb3-27"><a href="#cb3-27" tabindex="-1"></a><span class="co">#&gt;       &quot;name&quot;: &quot;&quot;,</span></span>
 <span id="cb3-28"><a href="#cb3-28" tabindex="-1"></a><span class="co">#&gt;       &quot;description&quot;: &quot;&quot;,</span></span>
-<span id="cb3-29"><a href="#cb3-29" tabindex="-1"></a><span class="co">#&gt;       &quot;datePublished&quot;: &quot;2026-10-15&quot;,</span></span>
+<span id="cb3-29"><a href="#cb3-29" tabindex="-1"></a><span class="co">#&gt;       &quot;datePublished&quot;: &quot;2026-12-16&quot;,</span></span>
 <span id="cb3-30"><a href="#cb3-30" tabindex="-1"></a><span class="co">#&gt;       &quot;license&quot;: {</span></span>
 <span id="cb3-31"><a href="#cb3-31" tabindex="-1"></a><span class="co">#&gt;         &quot;@id&quot;: &quot;http://spdx.org/licenses/CC-BY-4.0&quot;</span></span>
 <span id="cb3-32"><a href="#cb3-32" tabindex="-1"></a><span class="co">#&gt;       },</span></span>
@@ -1639,10 +1639,10 @@ them.</p>
 <span id="cb3-35"><a href="#cb3-35" tabindex="-1"></a><span class="co">#&gt;       },</span></span>
 <span id="cb3-36"><a href="#cb3-36" tabindex="-1"></a><span class="co">#&gt;       &quot;hasPart&quot;: [</span></span>
 <span id="cb3-37"><a href="#cb3-37" tabindex="-1"></a><span class="co">#&gt;         {</span></span>
-<span id="cb3-38"><a href="#cb3-38" tabindex="-1"></a><span class="co">#&gt;           &quot;@id&quot;: &quot;20261015T061348-dslogs-dsuser.log&quot;</span></span>
+<span id="cb3-38"><a href="#cb3-38" tabindex="-1"></a><span class="co">#&gt;           &quot;@id&quot;: &quot;20261216T131922-dslogs-dsuser.log&quot;</span></span>
 <span id="cb3-39"><a href="#cb3-39" tabindex="-1"></a><span class="co">#&gt;         },</span></span>
 <span id="cb3-40"><a href="#cb3-40" tabindex="-1"></a><span class="co">#&gt;         {</span></span>
-<span id="cb3-41"><a href="#cb3-41" tabindex="-1"></a><span class="co">#&gt;           &quot;@id&quot;: &quot;20261015T061349-dslogs-dsuser_mappings.csv&quot;</span></span>
+<span id="cb3-41"><a href="#cb3-41" tabindex="-1"></a><span class="co">#&gt;           &quot;@id&quot;: &quot;20261216T131923-dslogs-dsuser_mappings.csv&quot;</span></span>
 <span id="cb3-42"><a href="#cb3-42" tabindex="-1"></a><span class="co">#&gt;         }</span></span>
 <span id="cb3-43"><a href="#cb3-43" tabindex="-1"></a><span class="co">#&gt;       ]</span></span>
 <span id="cb3-44"><a href="#cb3-44" tabindex="-1"></a><span class="co">#&gt;     },</span></span>
@@ -1654,62 +1654,62 @@ them.</p>
 <span id="cb3-50"><a href="#cb3-50" tabindex="-1"></a><span class="co">#&gt;     {</span></span>
 <span id="cb3-51"><a href="#cb3-51" tabindex="-1"></a><span class="co">#&gt;       &quot;@id&quot;: &quot;#person:a0af2a94926db1b49ad7a812eef509d2&quot;,</span></span>
 <span id="cb3-52"><a href="#cb3-52" tabindex="-1"></a><span class="co">#&gt;       &quot;@type&quot;: &quot;Person&quot;,</span></span>
-<span id="cb3-53"><a href="#cb3-53" tabindex="-1"></a><span class="co">#&gt;       &quot;name&quot;: &quot;dsuser&quot;</span></span>
-<span id="cb3-54"><a href="#cb3-54" tabindex="-1"></a><span class="co">#&gt;     },</span></span>
-<span id="cb3-55"><a href="#cb3-55" tabindex="-1"></a><span class="co">#&gt;     {</span></span>
-<span id="cb3-56"><a href="#cb3-56" tabindex="-1"></a><span class="co">#&gt;       &quot;@id&quot;: &quot;#project:7ba189863f9f641196596cb28e04aa14&quot;,</span></span>
-<span id="cb3-57"><a href="#cb3-57" tabindex="-1"></a><span class="co">#&gt;       &quot;@type&quot;: &quot;Project&quot;,</span></span>
-<span id="cb3-58"><a href="#cb3-58" tabindex="-1"></a><span class="co">#&gt;       &quot;name&quot;: &quot;CNSIM&quot;,</span></span>
-<span id="cb3-59"><a href="#cb3-59" tabindex="-1"></a><span class="co">#&gt;       &quot;dateCreated&quot;: &quot;2026-10-15T04:36:56.200Z&quot;,</span></span>
-<span id="cb3-60"><a href="#cb3-60" tabindex="-1"></a><span class="co">#&gt;       &quot;dateModified&quot;: &quot;2026-10-15T04:37:01.258Z&quot;,</span></span>
-<span id="cb3-61"><a href="#cb3-61" tabindex="-1"></a><span class="co">#&gt;       &quot;hasPart&quot;: [</span></span>
-<span id="cb3-62"><a href="#cb3-62" tabindex="-1"></a><span class="co">#&gt;         {</span></span>
-<span id="cb3-63"><a href="#cb3-63" tabindex="-1"></a><span class="co">#&gt;           &quot;@id&quot;: &quot;#asset:fad6faf661584d53e58f9730b14c5aae&quot;</span></span>
-<span id="cb3-64"><a href="#cb3-64" tabindex="-1"></a><span class="co">#&gt;         }</span></span>
-<span id="cb3-65"><a href="#cb3-65" tabindex="-1"></a><span class="co">#&gt;       ]</span></span>
-<span id="cb3-66"><a href="#cb3-66" tabindex="-1"></a><span class="co">#&gt;     },</span></span>
-<span id="cb3-67"><a href="#cb3-67" tabindex="-1"></a><span class="co">#&gt;     {</span></span>
-<span id="cb3-68"><a href="#cb3-68" tabindex="-1"></a><span class="co">#&gt;       &quot;@id&quot;: &quot;#perm:9bf7f75b6c5b07d02830b95652cd39a0-dict-summary-read&quot;,</span></span>
-<span id="cb3-69"><a href="#cb3-69" tabindex="-1"></a><span class="co">#&gt;       &quot;@type&quot;: &quot;ReadAction&quot;,</span></span>
-<span id="cb3-70"><a href="#cb3-70" tabindex="-1"></a><span class="co">#&gt;       &quot;agent&quot;: {</span></span>
-<span id="cb3-71"><a href="#cb3-71" tabindex="-1"></a><span class="co">#&gt;         &quot;@id&quot;: &quot;#person:a0af2a94926db1b49ad7a812eef509d2&quot;</span></span>
-<span id="cb3-72"><a href="#cb3-72" tabindex="-1"></a><span class="co">#&gt;       },</span></span>
-<span id="cb3-73"><a href="#cb3-73" tabindex="-1"></a><span class="co">#&gt;       &quot;object&quot;: {</span></span>
-<span id="cb3-74"><a href="#cb3-74" tabindex="-1"></a><span class="co">#&gt;         &quot;@id&quot;: &quot;#asset:fad6faf661584d53e58f9730b14c5aae&quot;</span></span>
-<span id="cb3-75"><a href="#cb3-75" tabindex="-1"></a><span class="co">#&gt;       },</span></span>
-<span id="cb3-76"><a href="#cb3-76" tabindex="-1"></a><span class="co">#&gt;       &quot;actionStatus&quot;: &quot;PotentialActionStatus&quot;,</span></span>
-<span id="cb3-77"><a href="#cb3-77" tabindex="-1"></a><span class="co">#&gt;       &quot;description&quot;: &quot;User may view table dictionary and summary statistics only; access to individual values is restricted.&quot;</span></span>
-<span id="cb3-78"><a href="#cb3-78" tabindex="-1"></a><span class="co">#&gt;     },</span></span>
-<span id="cb3-79"><a href="#cb3-79" tabindex="-1"></a><span class="co">#&gt;     {</span></span>
-<span id="cb3-80"><a href="#cb3-80" tabindex="-1"></a><span class="co">#&gt;       &quot;@id&quot;: &quot;#asset:fad6faf661584d53e58f9730b14c5aae&quot;,</span></span>
-<span id="cb3-81"><a href="#cb3-81" tabindex="-1"></a><span class="co">#&gt;       &quot;@type&quot;: &quot;Dataset&quot;,</span></span>
-<span id="cb3-82"><a href="#cb3-82" tabindex="-1"></a><span class="co">#&gt;       &quot;name&quot;: &quot;CNSIM1&quot;,</span></span>
-<span id="cb3-83"><a href="#cb3-83" tabindex="-1"></a><span class="co">#&gt;       &quot;description&quot;: &quot;&quot;,</span></span>
-<span id="cb3-84"><a href="#cb3-84" tabindex="-1"></a><span class="co">#&gt;       &quot;url&quot;: &quot;/datasource/CNSIM/table/CNSIM1&quot;,</span></span>
-<span id="cb3-85"><a href="#cb3-85" tabindex="-1"></a><span class="co">#&gt;       &quot;dateCreated&quot;: &quot;2026-10-15T04:00:00Z&quot;,</span></span>
-<span id="cb3-86"><a href="#cb3-86" tabindex="-1"></a><span class="co">#&gt;       &quot;dateModified&quot;: &quot;2026-10-15T04:00:00Z&quot;,</span></span>
-<span id="cb3-87"><a href="#cb3-87" tabindex="-1"></a><span class="co">#&gt;       &quot;isPartOf&quot;: {</span></span>
-<span id="cb3-88"><a href="#cb3-88" tabindex="-1"></a><span class="co">#&gt;         &quot;@id&quot;: &quot;#project:7ba189863f9f641196596cb28e04aa14&quot;</span></span>
-<span id="cb3-89"><a href="#cb3-89" tabindex="-1"></a><span class="co">#&gt;       }</span></span>
-<span id="cb3-90"><a href="#cb3-90" tabindex="-1"></a><span class="co">#&gt;     },</span></span>
-<span id="cb3-91"><a href="#cb3-91" tabindex="-1"></a><span class="co">#&gt;     {</span></span>
-<span id="cb3-92"><a href="#cb3-92" tabindex="-1"></a><span class="co">#&gt;       &quot;@id&quot;: &quot;#disc:27d8c1d2233ecb654a24b635fd4dbd78&quot;,</span></span>
-<span id="cb3-93"><a href="#cb3-93" tabindex="-1"></a><span class="co">#&gt;       &quot;@type&quot;: &quot;PropertyValue&quot;,</span></span>
-<span id="cb3-94"><a href="#cb3-94" tabindex="-1"></a><span class="co">#&gt;       &quot;name&quot;: &quot;datashield.privacyLevel&quot;,</span></span>
-<span id="cb3-95"><a href="#cb3-95" tabindex="-1"></a><span class="co">#&gt;       &quot;value&quot;: &quot;5&quot;</span></span>
-<span id="cb3-96"><a href="#cb3-96" tabindex="-1"></a><span class="co">#&gt;     },</span></span>
-<span id="cb3-97"><a href="#cb3-97" tabindex="-1"></a><span class="co">#&gt;     {</span></span>
-<span id="cb3-98"><a href="#cb3-98" tabindex="-1"></a><span class="co">#&gt;       &quot;@id&quot;: &quot;#disc:46b65707a6b998f3b1364bc10e6d9b4b&quot;,</span></span>
-<span id="cb3-99"><a href="#cb3-99" tabindex="-1"></a><span class="co">#&gt;       &quot;@type&quot;: &quot;PropertyValue&quot;,</span></span>
-<span id="cb3-100"><a href="#cb3-100" tabindex="-1"></a><span class="co">#&gt;       &quot;name&quot;: &quot;default.datashield.privacyControlLevel&quot;,</span></span>
-<span id="cb3-101"><a href="#cb3-101" tabindex="-1"></a><span class="co">#&gt;       &quot;value&quot;: &quot;banana&quot;</span></span>
-<span id="cb3-102"><a href="#cb3-102" tabindex="-1"></a><span class="co">#&gt;     },</span></span>
-<span id="cb3-103"><a href="#cb3-103" tabindex="-1"></a><span class="co">#&gt;     {</span></span>
-<span id="cb3-104"><a href="#cb3-104" tabindex="-1"></a><span class="co">#&gt;       &quot;@id&quot;: &quot;#disc:7769282e7b0a1cb8887f60886c7b56ae&quot;,</span></span>
-<span id="cb3-105"><a href="#cb3-105" tabindex="-1"></a><span class="co">#&gt;       &quot;@type&quot;: &quot;PropertyValue&quot;,</span></span>
-<span id="cb3-106"><a href="#cb3-106" tabindex="-1"></a><span class="co">#&gt;       &quot;name&quot;: &quot;default.nfilter.glm&quot;,</span></span>
-<span id="cb3-107"><a href="#cb3-107" tabindex="-1"></a><span class="co">#&gt;       &quot;value&quot;: &quot;0.33&quot;</span></span>
-<span id="cb3-108"><a href="#cb3-108" tabindex="-1"></a><span class="co">#&gt;     },</span></span>
+<span id="cb3-53"><a href="#cb3-53" tabindex="-1"></a><span class="co">#&gt;       &quot;name&quot;: &quot;dsuser&quot;,</span></span>
+<span id="cb3-54"><a href="#cb3-54" tabindex="-1"></a><span class="co">#&gt;       &quot;memberOf&quot;: [</span></span>
+<span id="cb3-55"><a href="#cb3-55" tabindex="-1"></a><span class="co">#&gt;         {</span></span>
+<span id="cb3-56"><a href="#cb3-56" tabindex="-1"></a><span class="co">#&gt;           &quot;@id&quot;: &quot;#project:7ba189863f9f641196596cb28e04aa14&quot;</span></span>
+<span id="cb3-57"><a href="#cb3-57" tabindex="-1"></a><span class="co">#&gt;         }</span></span>
+<span id="cb3-58"><a href="#cb3-58" tabindex="-1"></a><span class="co">#&gt;       ]</span></span>
+<span id="cb3-59"><a href="#cb3-59" tabindex="-1"></a><span class="co">#&gt;     },</span></span>
+<span id="cb3-60"><a href="#cb3-60" tabindex="-1"></a><span class="co">#&gt;     {</span></span>
+<span id="cb3-61"><a href="#cb3-61" tabindex="-1"></a><span class="co">#&gt;       &quot;@id&quot;: &quot;#project:7ba189863f9f641196596cb28e04aa14&quot;,</span></span>
+<span id="cb3-62"><a href="#cb3-62" tabindex="-1"></a><span class="co">#&gt;       &quot;@type&quot;: &quot;Project&quot;,</span></span>
+<span id="cb3-63"><a href="#cb3-63" tabindex="-1"></a><span class="co">#&gt;       &quot;name&quot;: &quot;CNSIM&quot;,</span></span>
+<span id="cb3-64"><a href="#cb3-64" tabindex="-1"></a><span class="co">#&gt;       &quot;dateCreated&quot;: &quot;2026-12-16T04:32:20.728Z&quot;,</span></span>
+<span id="cb3-65"><a href="#cb3-65" tabindex="-1"></a><span class="co">#&gt;       &quot;dateModified&quot;: &quot;2026-12-16T04:32:25.715Z&quot;,</span></span>
+<span id="cb3-66"><a href="#cb3-66" tabindex="-1"></a><span class="co">#&gt;       &quot;hasPart&quot;: [</span></span>
+<span id="cb3-67"><a href="#cb3-67" tabindex="-1"></a><span class="co">#&gt;         {</span></span>
+<span id="cb3-68"><a href="#cb3-68" tabindex="-1"></a><span class="co">#&gt;           &quot;@id&quot;: &quot;#asset:fad6faf661584d53e58f9730b14c5aae&quot;</span></span>
+<span id="cb3-69"><a href="#cb3-69" tabindex="-1"></a><span class="co">#&gt;         }</span></span>
+<span id="cb3-70"><a href="#cb3-70" tabindex="-1"></a><span class="co">#&gt;       ]</span></span>
+<span id="cb3-71"><a href="#cb3-71" tabindex="-1"></a><span class="co">#&gt;     },</span></span>
+<span id="cb3-72"><a href="#cb3-72" tabindex="-1"></a><span class="co">#&gt;     {</span></span>
+<span id="cb3-73"><a href="#cb3-73" tabindex="-1"></a><span class="co">#&gt;       &quot;@id&quot;: &quot;#perm:9bf7f75b6c5b07d02830b95652cd39a0-dict-summary-read&quot;,</span></span>
+<span id="cb3-74"><a href="#cb3-74" tabindex="-1"></a><span class="co">#&gt;       &quot;@type&quot;: &quot;ReadAction&quot;,</span></span>
+<span id="cb3-75"><a href="#cb3-75" tabindex="-1"></a><span class="co">#&gt;       &quot;agent&quot;: {</span></span>
+<span id="cb3-76"><a href="#cb3-76" tabindex="-1"></a><span class="co">#&gt;         &quot;@id&quot;: &quot;#person:a0af2a94926db1b49ad7a812eef509d2&quot;</span></span>
+<span id="cb3-77"><a href="#cb3-77" tabindex="-1"></a><span class="co">#&gt;       },</span></span>
+<span id="cb3-78"><a href="#cb3-78" tabindex="-1"></a><span class="co">#&gt;       &quot;object&quot;: {</span></span>
+<span id="cb3-79"><a href="#cb3-79" tabindex="-1"></a><span class="co">#&gt;         &quot;@id&quot;: &quot;#asset:fad6faf661584d53e58f9730b14c5aae&quot;</span></span>
+<span id="cb3-80"><a href="#cb3-80" tabindex="-1"></a><span class="co">#&gt;       },</span></span>
+<span id="cb3-81"><a href="#cb3-81" tabindex="-1"></a><span class="co">#&gt;       &quot;actionStatus&quot;: &quot;PotentialActionStatus&quot;,</span></span>
+<span id="cb3-82"><a href="#cb3-82" tabindex="-1"></a><span class="co">#&gt;       &quot;description&quot;: &quot;User may view table dictionary and summary statistics only; access to individual values is restricted.&quot;</span></span>
+<span id="cb3-83"><a href="#cb3-83" tabindex="-1"></a><span class="co">#&gt;     },</span></span>
+<span id="cb3-84"><a href="#cb3-84" tabindex="-1"></a><span class="co">#&gt;     {</span></span>
+<span id="cb3-85"><a href="#cb3-85" tabindex="-1"></a><span class="co">#&gt;       &quot;@id&quot;: &quot;#asset:fad6faf661584d53e58f9730b14c5aae&quot;,</span></span>
+<span id="cb3-86"><a href="#cb3-86" tabindex="-1"></a><span class="co">#&gt;       &quot;@type&quot;: &quot;Dataset&quot;,</span></span>
+<span id="cb3-87"><a href="#cb3-87" tabindex="-1"></a><span class="co">#&gt;       &quot;name&quot;: &quot;CNSIM1&quot;,</span></span>
+<span id="cb3-88"><a href="#cb3-88" tabindex="-1"></a><span class="co">#&gt;       &quot;description&quot;: &quot;table CNSIM1&quot;,</span></span>
+<span id="cb3-89"><a href="#cb3-89" tabindex="-1"></a><span class="co">#&gt;       &quot;url&quot;: &quot;/datasource/CNSIM/table/CNSIM1&quot;,</span></span>
+<span id="cb3-90"><a href="#cb3-90" tabindex="-1"></a><span class="co">#&gt;       &quot;dateCreated&quot;: &quot;2026-12-16T04:32:22Z&quot;,</span></span>
+<span id="cb3-91"><a href="#cb3-91" tabindex="-1"></a><span class="co">#&gt;       &quot;dateModified&quot;: &quot;2026-12-16T04:32:23Z&quot;,</span></span>
+<span id="cb3-92"><a href="#cb3-92" tabindex="-1"></a><span class="co">#&gt;       &quot;isPartOf&quot;: {</span></span>
+<span id="cb3-93"><a href="#cb3-93" tabindex="-1"></a><span class="co">#&gt;         &quot;@id&quot;: &quot;#project:7ba189863f9f641196596cb28e04aa14&quot;</span></span>
+<span id="cb3-94"><a href="#cb3-94" tabindex="-1"></a><span class="co">#&gt;       }</span></span>
+<span id="cb3-95"><a href="#cb3-95" tabindex="-1"></a><span class="co">#&gt;     },</span></span>
+<span id="cb3-96"><a href="#cb3-96" tabindex="-1"></a><span class="co">#&gt;     {</span></span>
+<span id="cb3-97"><a href="#cb3-97" tabindex="-1"></a><span class="co">#&gt;       &quot;@id&quot;: &quot;#disc:27d8c1d2233ecb654a24b635fd4dbd78&quot;,</span></span>
+<span id="cb3-98"><a href="#cb3-98" tabindex="-1"></a><span class="co">#&gt;       &quot;@type&quot;: &quot;PropertyValue&quot;,</span></span>
+<span id="cb3-99"><a href="#cb3-99" tabindex="-1"></a><span class="co">#&gt;       &quot;name&quot;: &quot;datashield.privacyLevel&quot;,</span></span>
+<span id="cb3-100"><a href="#cb3-100" tabindex="-1"></a><span class="co">#&gt;       &quot;value&quot;: &quot;5&quot;</span></span>
+<span id="cb3-101"><a href="#cb3-101" tabindex="-1"></a><span class="co">#&gt;     },</span></span>
+<span id="cb3-102"><a href="#cb3-102" tabindex="-1"></a><span class="co">#&gt;     {</span></span>
+<span id="cb3-103"><a href="#cb3-103" tabindex="-1"></a><span class="co">#&gt;       &quot;@id&quot;: &quot;#disc:46b65707a6b998f3b1364bc10e6d9b4b&quot;,</span></span>
+<span id="cb3-104"><a href="#cb3-104" tabindex="-1"></a><span class="co">#&gt;       &quot;@type&quot;: &quot;PropertyValue&quot;,</span></span>
+<span id="cb3-105"><a href="#cb3-105" tabindex="-1"></a><span class="co">#&gt;       &quot;name&quot;: &quot;default.datashield.privacyControlLevel&quot;,</span></span>
+<span id="cb3-106"><a href="#cb3-106" tabindex="-1"></a><span class="co">#&gt;       &quot;value&quot;: &quot;banana&quot;</span></span>
+<span id="cb3-107"><a href="#cb3-107" tabindex="-1"></a><span class="co">#&gt;     },</span></span>
+<span id="cb3-108"><a href="#cb3-108" tabindex="-1"></a><span class="co">#&gt;     {</span></span>
 <span id="cb3-109"><a href="#cb3-109" tabindex="-1"></a><span class="co">#&gt;   ❗ &lt;file truncated, set `options(max_lines = Inf)` to display all&gt;</span></span>
 <span id="cb3-110"><a href="#cb3-110" tabindex="-1"></a><span class="co">#&gt;   ]</span></span>
 <span id="cb3-111"><a href="#cb3-111" tabindex="-1"></a><span class="co">#&gt; }</span></span></code></pre></div>
@@ -1735,8 +1735,8 @@ report:</p>
 <span id="cb4-15"><a href="#cb4-15" tabindex="-1"></a></span>
 <span id="cb4-16"><a href="#cb4-16" tabindex="-1"></a><span class="co"># overview diagram</span></span>
 <span id="cb4-17"><a href="#cb4-17" tabindex="-1"></a>study_parts<span class="sc">$</span>overview_diagram</span></code></pre></div>
-<div class="grViz html-widget html-fill-item" id="htmlwidget-b8f31f97b4f0cc77e018" style="width:100%;height:288px;"></div>
-<script type="application/json" data-for="htmlwidget-b8f31f97b4f0cc77e018">{"x":{"diagram":"digraph vtree {\ngraph [nodesep=0.1, ranksep=0.5, tooltip=\" \"]\nnode [fontname = \"Arial\", fontcolor = black,shape = rectangle, color = black, tooltip=\" \",margin=0.1]\nNode_L0_0 [style=invisible]\n\nNode_L1_0[label=<<FONT POINT-SIZE=\"24\"><FONT COLOR=\"#DE2D26\"><B>Server  <\/B><\/FONT><\/FONT>> shape=none margin=0]\nNode_L0_0 -> Node_L1_0 [style=invisible arrowhead=none]\n\nNode_L2_0[label=<<FONT POINT-SIZE=\"24\"><FONT COLOR=\"#3182BD\"><B>Project  <\/B><\/FONT><\/FONT>> shape=none margin=0]\nNode_L1_0 -> Node_L2_0 [style=invisible arrowhead=none]\n\nNode_L3_0[label=<<FONT POINT-SIZE=\"24\"><FONT COLOR=\"#31A354\"><B>Data  <\/B><\/FONT><\/FONT>> shape=none margin=0]\nNode_L2_0 -> Node_L3_0 [style=invisible arrowhead=none]\n\nNode_L4_0[label=<<FONT POINT-SIZE=\"24\"><FONT COLOR=\"#E6550D\"><B>Access<BR/>Level  <\/B><\/FONT><\/FONT>> shape=none margin=0]\nNode_L3_0 -> Node_L4_0 [style=invisible arrowhead=none]\n\nNode_L5_0[label=<<FONT POINT-SIZE=\"24\"><FONT COLOR=\"#756BB1\"><B>People  <\/B><\/FONT><\/FONT>> shape=none margin=0]\nNode_L4_0 -> Node_L5_0 [style=invisible arrowhead=none]\n\nNode_L6_0[label=<<FONT POINT-SIZE=\"24\"><FONT COLOR=\"#31A354\"><B>Function  <\/B><\/FONT><\/FONT>> shape=none margin=0]\nNode_L5_0 -> Node_L6_0 [style=invisible arrowhead=none]\n\nedge[style=solid]\nNode_1->Node_2 Node_1->Node_3\nNode_2->Node_4\nNode_4->Node_5\nNode_5->Node_6\nNode_6->Node_7\nNode_7->Node_8 Node_7->Node_9 Node_7->Node_10 Node_7->Node_11 Node_7->Node_12 Node_7->Node_13\nNode_3->Node_14\nNode_14->Node_15\nNode_15->Node_16\nNode_16->Node_17\nNode_17->Node_18 Node_17->Node_19 Node_17->Node_20 Node_17->Node_21 Node_17->Node_22 Node_17->Node_23\n\nNode_1[label=<DataSHIELD<BR/>server<BR/>14>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#EFF3FF>]\nNode_2[label=<site_<BR/>a<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#FEE0D2>  ]\nNode_1[label=<DataSHIELD<BR/>server<BR/>14>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#EFF3FF>]\nNode_3[label=<site_<BR/>b<BR/>>  fontcolor=<#ffffff> color=black style=\"rounded,filled\" fillcolor=<#DE2D26>  ]\nNode_4[label=<CNSIM<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#9ECAE1>  ]\nNode_5[label=<CNSIM1<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#A1D99B>  ]\nNode_6[label=<read<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#FDAE6B>  ]\nNode_7[label=<dsuser<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#BCBDDC>  ]\nNode_8[label=<DSI::datashield.<BR/>assign.<BR/>table<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#D9F0A3>  ]\nNode_9[label=<base::exists<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#ADDD8E>  ]\nNode_10[label=<dsBase::classDS<BR/>>  fontcolor=<#ffffff> color=black style=\"rounded,filled\" fillcolor=<#78C679>  ]\nNode_11[label=<dsBase::colnamesDS<BR/>>  fontcolor=<#ffffff> color=black style=\"rounded,filled\" fillcolor=<#41AB5D>  ]\nNode_12[label=<dsBase::dimDS<BR/>>  fontcolor=<#ffffff> color=black style=\"rounded,filled\" fillcolor=<#238443>  ]\nNode_13[label=<dsBase::isValidDS<BR/>>  fontcolor=<#ffffff> color=black style=\"rounded,filled\" fillcolor=<#005A32>  ]\nNode_14[label=<CNSIM<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#9ECAE1>  ]\nNode_15[label=<CNSIM1<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#A1D99B>  ]\nNode_16[label=<read<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#FDAE6B>  ]\nNode_17[label=<dsuser<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#BCBDDC>  ]\nNode_18[label=<DSI::datashield.<BR/>assign.<BR/>table<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#D9F0A3>  ]\nNode_19[label=<base::exists<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#ADDD8E>  ]\nNode_20[label=<dsBase::classDS<BR/>>  fontcolor=<#ffffff> color=black style=\"rounded,filled\" fillcolor=<#78C679>  ]\nNode_21[label=<dsBase::colnamesDS<BR/>>  fontcolor=<#ffffff> color=black style=\"rounded,filled\" fillcolor=<#41AB5D>  ]\nNode_22[label=<dsBase::dimDS<BR/>>  fontcolor=<#ffffff> color=black style=\"rounded,filled\" fillcolor=<#238443>  ]\nNode_23[label=<dsBase::isValidDS<BR/>>  fontcolor=<#ffffff> color=black style=\"rounded,filled\" fillcolor=<#005A32>  ]\n\n}\n","config":{"engine":"dot","options":null}},"evals":[],"jsHooks":[]}</script>
+<div class="grViz html-widget html-fill-item" id="htmlwidget-ad593e11d8a1c98cfb2c" style="width:100%;height:288px;"></div>
+<script type="application/json" data-for="htmlwidget-ad593e11d8a1c98cfb2c">{"x":{"diagram":"digraph vtree {\ngraph [nodesep=0.1, ranksep=0.5, tooltip=\" \"]\nnode [fontname = \"Arial\", fontcolor = black,shape = rectangle, color = black, tooltip=\" \",margin=0.1]\nNode_L0_0 [style=invisible]\n\nNode_L1_0[label=<<FONT POINT-SIZE=\"24\"><FONT COLOR=\"#DE2D26\"><B>Server  <\/B><\/FONT><\/FONT>> shape=none margin=0]\nNode_L0_0 -> Node_L1_0 [style=invisible arrowhead=none]\n\nNode_L2_0[label=<<FONT POINT-SIZE=\"24\"><FONT COLOR=\"#3182BD\"><B>Project  <\/B><\/FONT><\/FONT>> shape=none margin=0]\nNode_L1_0 -> Node_L2_0 [style=invisible arrowhead=none]\n\nNode_L3_0[label=<<FONT POINT-SIZE=\"24\"><FONT COLOR=\"#31A354\"><B>Data  <\/B><\/FONT><\/FONT>> shape=none margin=0]\nNode_L2_0 -> Node_L3_0 [style=invisible arrowhead=none]\n\nNode_L4_0[label=<<FONT POINT-SIZE=\"24\"><FONT COLOR=\"#E6550D\"><B>Access<BR/>Level  <\/B><\/FONT><\/FONT>> shape=none margin=0]\nNode_L3_0 -> Node_L4_0 [style=invisible arrowhead=none]\n\nNode_L5_0[label=<<FONT POINT-SIZE=\"24\"><FONT COLOR=\"#756BB1\"><B>People  <\/B><\/FONT><\/FONT>> shape=none margin=0]\nNode_L4_0 -> Node_L5_0 [style=invisible arrowhead=none]\n\nNode_L6_0[label=<<FONT POINT-SIZE=\"24\"><FONT COLOR=\"#31A354\"><B>Function  <\/B><\/FONT><\/FONT>> shape=none margin=0]\nNode_L5_0 -> Node_L6_0 [style=invisible arrowhead=none]\n\nedge[style=solid]\nNode_1->Node_2 Node_1->Node_3\nNode_2->Node_4\nNode_4->Node_5\nNode_5->Node_6\nNode_6->Node_7\nNode_7->Node_8 Node_7->Node_9 Node_7->Node_10 Node_7->Node_11 Node_7->Node_12 Node_7->Node_13\nNode_3->Node_14\nNode_14->Node_15\nNode_15->Node_16\nNode_16->Node_17\nNode_17->Node_18 Node_17->Node_19 Node_17->Node_20 Node_17->Node_21 Node_17->Node_22 Node_17->Node_23\n\nNode_1[label=<DataSHIELD<BR/>server<BR/>14>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#EFF3FF>]\nNode_2[label=<site_<BR/>a<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#FEE0D2>  ]\nNode_1[label=<DataSHIELD<BR/>server<BR/>14>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#EFF3FF>]\nNode_3[label=<site_<BR/>b<BR/>>  fontcolor=<#ffffff> color=black style=\"rounded,filled\" fillcolor=<#DE2D26>  ]\nNode_4[label=<CNSIM<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#9ECAE1>  ]\nNode_5[label=<CNSIM1<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#A1D99B>  ]\nNode_6[label=<read<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#FDAE6B>  ]\nNode_7[label=<dsuser<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#BCBDDC>  ]\nNode_8[label=<DSI::datashield.<BR/>assign.<BR/>table<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#D9F0A3>  ]\nNode_9[label=<base::exists<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#ADDD8E>  ]\nNode_10[label=<dsBase::classDS<BR/>>  fontcolor=<#ffffff> color=black style=\"rounded,filled\" fillcolor=<#78C679>  ]\nNode_11[label=<dsBase::colnamesDS<BR/>>  fontcolor=<#ffffff> color=black style=\"rounded,filled\" fillcolor=<#41AB5D>  ]\nNode_12[label=<dsBase::dimDS<BR/>>  fontcolor=<#ffffff> color=black style=\"rounded,filled\" fillcolor=<#238443>  ]\nNode_13[label=<dsBase::isValidDS<BR/>>  fontcolor=<#ffffff> color=black style=\"rounded,filled\" fillcolor=<#005A32>  ]\nNode_14[label=<CNSIM<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#9ECAE1>  ]\nNode_15[label=<CNSIM1<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#A1D99B>  ]\nNode_16[label=<read<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#FDAE6B>  ]\nNode_17[label=<dsuser<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#BCBDDC>  ]\nNode_18[label=<DSI::datashield.<BR/>assign.<BR/>table<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#D9F0A3>  ]\nNode_19[label=<base::exists<BR/>>  fontcolor=<#000000> color=black style=\"rounded,filled\" fillcolor=<#ADDD8E>  ]\nNode_20[label=<dsBase::classDS<BR/>>  fontcolor=<#ffffff> color=black style=\"rounded,filled\" fillcolor=<#78C679>  ]\nNode_21[label=<dsBase::colnamesDS<BR/>>  fontcolor=<#ffffff> color=black style=\"rounded,filled\" fillcolor=<#41AB5D>  ]\nNode_22[label=<dsBase::dimDS<BR/>>  fontcolor=<#ffffff> color=black style=\"rounded,filled\" fillcolor=<#238443>  ]\nNode_23[label=<dsBase::isValidDS<BR/>>  fontcolor=<#ffffff> color=black style=\"rounded,filled\" fillcolor=<#005A32>  ]\n\n}\n","config":{"engine":"dot","options":null}},"evals":[],"jsHooks":[]}</script>
 <div class="sourceCode" id="cb5"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" tabindex="-1"></a></span>
 <span id="cb5-2"><a href="#cb5-2" tabindex="-1"></a><span class="co"># overview table (Safe People, Safe Project and Safe Data)</span></span>
 <span id="cb5-3"><a href="#cb5-3" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(study_parts<span class="sc">$</span>overview_data)</span></code></pre></div>
@@ -1769,7 +1769,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left"></td>
-<td align="left">2026-10-15T08:51:51Z</td>
+<td align="left">2026-12-16T05:12:04Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -1778,7 +1778,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T08:51:52Z</td>
+<td align="left">2026-12-16T05:12:06Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -1787,7 +1787,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">base::exists</td>
-<td align="left">2026-10-15T08:51:54Z</td>
+<td align="left">2026-12-16T05:12:08Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -1796,7 +1796,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::classDS</td>
-<td align="left">2026-10-15T08:51:54Z</td>
+<td align="left">2026-12-16T05:12:08Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -1805,7 +1805,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::isValidDS</td>
-<td align="left">2026-10-15T08:51:54Z</td>
+<td align="left">2026-12-16T05:12:08Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -1814,7 +1814,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::dimDS</td>
-<td align="left">2026-10-15T08:51:55Z</td>
+<td align="left">2026-12-16T05:12:08Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -1823,7 +1823,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::colnamesDS</td>
-<td align="left">2026-10-15T08:51:55Z</td>
+<td align="left">2026-12-16T05:12:08Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -1832,7 +1832,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left"></td>
-<td align="left">2026-10-15T08:53:43Z</td>
+<td align="left">2026-12-16T10:51:33Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -1841,25 +1841,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T08:53:43Z</td>
-</tr>
-<tr class="even">
-<td align="left">site_a</td>
-<td align="left">CNSIM</td>
-<td align="left">CNSIM1</td>
-<td align="left">read</td>
-<td align="left">dsuser</td>
-<td align="left"></td>
-<td align="left">2026-10-15T08:56:16Z</td>
-</tr>
-<tr class="odd">
-<td align="left">site_a</td>
-<td align="left">CNSIM</td>
-<td align="left">CNSIM1</td>
-<td align="left">read</td>
-<td align="left">dsuser</td>
-<td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T08:56:16Z</td>
+<td align="left">2026-12-16T10:51:34Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -1868,7 +1850,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">base::exists</td>
-<td align="left">2026-10-15T08:56:18Z</td>
+<td align="left">2026-12-16T10:51:35Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -1877,7 +1859,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::classDS</td>
-<td align="left">2026-10-15T08:56:18Z</td>
+<td align="left">2026-12-16T10:51:35Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -1886,7 +1868,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::isValidDS</td>
-<td align="left">2026-10-15T08:56:18Z</td>
+<td align="left">2026-12-16T10:51:35Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -1895,7 +1877,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::dimDS</td>
-<td align="left">2026-10-15T08:56:18Z</td>
+<td align="left">2026-12-16T10:51:35Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -1904,7 +1886,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::colnamesDS</td>
-<td align="left">2026-10-15T08:56:18Z</td>
+<td align="left">2026-12-16T10:51:35Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -1913,7 +1895,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left"></td>
-<td align="left">2026-10-15T09:32:39Z</td>
+<td align="left">2026-12-16T10:53:08Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -1922,7 +1904,25 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T09:32:40Z</td>
+<td align="left">2026-12-16T10:53:08Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T10:53:22Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T10:53:22Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -1931,7 +1931,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">base::exists</td>
-<td align="left">2026-10-15T09:32:41Z</td>
+<td align="left">2026-12-16T10:53:23Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -1940,7 +1940,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::classDS</td>
-<td align="left">2026-10-15T09:32:41Z</td>
+<td align="left">2026-12-16T10:53:24Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -1949,7 +1949,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::isValidDS</td>
-<td align="left">2026-10-15T09:32:41Z</td>
+<td align="left">2026-12-16T10:53:24Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -1958,7 +1958,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::dimDS</td>
-<td align="left">2026-10-15T09:32:42Z</td>
+<td align="left">2026-12-16T10:53:24Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -1967,7 +1967,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::colnamesDS</td>
-<td align="left">2026-10-15T09:32:42Z</td>
+<td align="left">2026-12-16T10:53:24Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -1976,7 +1976,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left"></td>
-<td align="left">2026-10-15T09:34:37Z</td>
+<td align="left">2026-12-16T11:25:30Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -1985,25 +1985,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T09:34:38Z</td>
-</tr>
-<tr class="even">
-<td align="left">site_a</td>
-<td align="left">CNSIM</td>
-<td align="left">CNSIM1</td>
-<td align="left">read</td>
-<td align="left">dsuser</td>
-<td align="left"></td>
-<td align="left">2026-10-15T09:36:43Z</td>
-</tr>
-<tr class="odd">
-<td align="left">site_a</td>
-<td align="left">CNSIM</td>
-<td align="left">CNSIM1</td>
-<td align="left">read</td>
-<td align="left">dsuser</td>
-<td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T09:36:44Z</td>
+<td align="left">2026-12-16T11:25:30Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -2012,7 +1994,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">base::exists</td>
-<td align="left">2026-10-15T09:36:45Z</td>
+<td align="left">2026-12-16T11:25:31Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -2021,7 +2003,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::classDS</td>
-<td align="left">2026-10-15T09:36:45Z</td>
+<td align="left">2026-12-16T11:25:32Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -2030,7 +2012,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::isValidDS</td>
-<td align="left">2026-10-15T09:36:45Z</td>
+<td align="left">2026-12-16T11:25:32Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -2039,7 +2021,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::dimDS</td>
-<td align="left">2026-10-15T09:36:45Z</td>
+<td align="left">2026-12-16T11:25:32Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -2048,7 +2030,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::colnamesDS</td>
-<td align="left">2026-10-15T09:36:46Z</td>
+<td align="left">2026-12-16T11:25:32Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -2057,7 +2039,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left"></td>
-<td align="left">2026-10-15T09:39:33Z</td>
+<td align="left">2026-12-16T12:49:13Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -2066,7 +2048,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T09:39:34Z</td>
+<td align="left">2026-12-16T12:49:14Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -2075,7 +2057,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">base::exists</td>
-<td align="left">2026-10-15T09:39:35Z</td>
+<td align="left">2026-12-16T12:49:15Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -2084,7 +2066,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::classDS</td>
-<td align="left">2026-10-15T09:39:35Z</td>
+<td align="left">2026-12-16T12:49:15Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -2093,7 +2075,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::isValidDS</td>
-<td align="left">2026-10-15T09:39:35Z</td>
+<td align="left">2026-12-16T12:49:16Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -2102,7 +2084,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::dimDS</td>
-<td align="left">2026-10-15T09:39:36Z</td>
+<td align="left">2026-12-16T12:49:16Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -2111,7 +2093,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::colnamesDS</td>
-<td align="left">2026-10-15T09:39:36Z</td>
+<td align="left">2026-12-16T12:49:16Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -2120,7 +2102,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left"></td>
-<td align="left">2026-10-15T09:43:10Z</td>
+<td align="left">2026-12-16T12:50:24Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -2129,7 +2111,25 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T09:43:11Z</td>
+<td align="left">2026-12-16T12:50:25Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T12:50:39Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T12:50:40Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -2138,7 +2138,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">base::exists</td>
-<td align="left">2026-10-15T09:43:12Z</td>
+<td align="left">2026-12-16T12:50:41Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -2147,7 +2147,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::classDS</td>
-<td align="left">2026-10-15T09:43:13Z</td>
+<td align="left">2026-12-16T12:50:41Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -2156,7 +2156,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::isValidDS</td>
-<td align="left">2026-10-15T09:43:13Z</td>
+<td align="left">2026-12-16T12:50:41Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -2165,7 +2165,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::dimDS</td>
-<td align="left">2026-10-15T09:43:13Z</td>
+<td align="left">2026-12-16T12:50:41Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -2174,7 +2174,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::colnamesDS</td>
-<td align="left">2026-10-15T09:43:13Z</td>
+<td align="left">2026-12-16T12:50:41Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -2183,7 +2183,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left"></td>
-<td align="left">2026-10-15T09:45:36Z</td>
+<td align="left">2026-12-16T12:50:53Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -2192,25 +2192,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T09:45:36Z</td>
-</tr>
-<tr class="odd">
-<td align="left">site_a</td>
-<td align="left">CNSIM</td>
-<td align="left">CNSIM1</td>
-<td align="left">read</td>
-<td align="left">dsuser</td>
-<td align="left"></td>
-<td align="left">2026-10-15T09:47:38Z</td>
-</tr>
-<tr class="even">
-<td align="left">site_a</td>
-<td align="left">CNSIM</td>
-<td align="left">CNSIM1</td>
-<td align="left">read</td>
-<td align="left">dsuser</td>
-<td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T09:47:38Z</td>
+<td align="left">2026-12-16T12:50:53Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -2219,7 +2201,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">base::exists</td>
-<td align="left">2026-10-15T09:47:39Z</td>
+<td align="left">2026-12-16T12:50:54Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -2228,7 +2210,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::classDS</td>
-<td align="left">2026-10-15T09:47:39Z</td>
+<td align="left">2026-12-16T12:50:55Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -2237,7 +2219,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::isValidDS</td>
-<td align="left">2026-10-15T09:47:39Z</td>
+<td align="left">2026-12-16T12:50:55Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -2246,7 +2228,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::dimDS</td>
-<td align="left">2026-10-15T09:47:40Z</td>
+<td align="left">2026-12-16T12:50:55Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -2255,7 +2237,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::colnamesDS</td>
-<td align="left">2026-10-15T09:47:40Z</td>
+<td align="left">2026-12-16T12:50:55Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -2264,7 +2246,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left"></td>
-<td align="left">2026-10-15T09:49:05Z</td>
+<td align="left">2026-12-16T12:54:49Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -2273,7 +2255,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T09:49:05Z</td>
+<td align="left">2026-12-16T12:54:50Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -2282,7 +2264,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">base::exists</td>
-<td align="left">2026-10-15T09:49:07Z</td>
+<td align="left">2026-12-16T12:54:51Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -2291,7 +2273,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::classDS</td>
-<td align="left">2026-10-15T09:49:07Z</td>
+<td align="left">2026-12-16T12:54:52Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -2300,7 +2282,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::isValidDS</td>
-<td align="left">2026-10-15T09:49:07Z</td>
+<td align="left">2026-12-16T12:54:52Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_a</td>
@@ -2309,7 +2291,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::dimDS</td>
-<td align="left">2026-10-15T09:49:07Z</td>
+<td align="left">2026-12-16T12:54:52Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_a</td>
@@ -2318,7 +2300,997 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::colnamesDS</td>
-<td align="left">2026-10-15T09:49:07Z</td>
+<td align="left">2026-12-16T12:54:52Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:06:22Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:06:23Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:06:24Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:06:24Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:06:24Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:06:24Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:06:24Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:10:40Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:10:40Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:10:41Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:10:42Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:10:42Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:10:42Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:10:42Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:11:32Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:11:33Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:11:35Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:11:35Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:11:35Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:11:36Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:11:37Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:11:41Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:11:41Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:11:43Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:11:43Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:11:43Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:11:44Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:11:44Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:11:55Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:11:56Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:11:57Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:11:58Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:11:58Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:11:58Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:11:59Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:12:04Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:12:05Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:12:06Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:12:07Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:12:07Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:12:07Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:12:08Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:12:08Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:12:08Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:12:23Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:12:23Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:12:25Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:12:25Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:12:25Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:12:25Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:12:25Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:12:39Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:12:39Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:12:41Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:12:42Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:12:42Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:12:43Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:12:44Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:12:47Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:12:48Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:12:52Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:12:52Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:13:07Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:13:08Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:13:18Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:13:19Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:13:20Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:13:20Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:13:21Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:13:21Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:13:21Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:13:22Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:13:22Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:13:22Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:13:23Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:13:23Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:13:23Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:13:24Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:13:33Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:13:34Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:13:36Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:13:36Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:13:36Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:13:36Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:13:37Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:13:37Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:13:37Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:13:39Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:13:39Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:13:39Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:13:39Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:13:40Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:14:13Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:14:14Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:14:55Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:14:55Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:15:02Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:15:02Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:15:04Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:15:05Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:15:05Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:15:06Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:15:06Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:15:24Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:15:25Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:15:26Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:15:27Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:15:27Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:15:27Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_a</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:15:28Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2327,7 +3299,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left"></td>
-<td align="left">2026-10-15T08:51:51Z</td>
+<td align="left">2026-12-16T05:12:04Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2336,7 +3308,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T08:51:52Z</td>
+<td align="left">2026-12-16T05:12:06Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2345,7 +3317,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">base::exists</td>
-<td align="left">2026-10-15T08:51:54Z</td>
+<td align="left">2026-12-16T05:12:08Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2354,7 +3326,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::classDS</td>
-<td align="left">2026-10-15T08:51:54Z</td>
+<td align="left">2026-12-16T05:12:08Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2363,7 +3335,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::isValidDS</td>
-<td align="left">2026-10-15T08:51:54Z</td>
+<td align="left">2026-12-16T05:12:08Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2372,7 +3344,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::dimDS</td>
-<td align="left">2026-10-15T08:51:55Z</td>
+<td align="left">2026-12-16T05:12:08Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2381,7 +3353,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::colnamesDS</td>
-<td align="left">2026-10-15T08:51:55Z</td>
+<td align="left">2026-12-16T05:12:08Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2390,7 +3362,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left"></td>
-<td align="left">2026-10-15T08:53:43Z</td>
+<td align="left">2026-12-16T10:51:33Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2399,25 +3371,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T08:53:43Z</td>
-</tr>
-<tr class="even">
-<td align="left">site_b</td>
-<td align="left">CNSIM</td>
-<td align="left">CNSIM1</td>
-<td align="left">read</td>
-<td align="left">dsuser</td>
-<td align="left"></td>
-<td align="left">2026-10-15T08:56:16Z</td>
-</tr>
-<tr class="odd">
-<td align="left">site_b</td>
-<td align="left">CNSIM</td>
-<td align="left">CNSIM1</td>
-<td align="left">read</td>
-<td align="left">dsuser</td>
-<td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T08:56:16Z</td>
+<td align="left">2026-12-16T10:51:34Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2426,7 +3380,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">base::exists</td>
-<td align="left">2026-10-15T08:56:18Z</td>
+<td align="left">2026-12-16T10:51:35Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2435,7 +3389,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::classDS</td>
-<td align="left">2026-10-15T08:56:18Z</td>
+<td align="left">2026-12-16T10:51:35Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2444,7 +3398,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::isValidDS</td>
-<td align="left">2026-10-15T08:56:18Z</td>
+<td align="left">2026-12-16T10:51:35Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2453,7 +3407,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::dimDS</td>
-<td align="left">2026-10-15T08:56:18Z</td>
+<td align="left">2026-12-16T10:51:35Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2462,7 +3416,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::colnamesDS</td>
-<td align="left">2026-10-15T08:56:18Z</td>
+<td align="left">2026-12-16T10:51:35Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2471,7 +3425,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left"></td>
-<td align="left">2026-10-15T09:32:39Z</td>
+<td align="left">2026-12-16T10:53:08Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2480,7 +3434,25 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T09:32:40Z</td>
+<td align="left">2026-12-16T10:53:08Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T10:53:22Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T10:53:22Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2489,7 +3461,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">base::exists</td>
-<td align="left">2026-10-15T09:32:41Z</td>
+<td align="left">2026-12-16T10:53:23Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2498,7 +3470,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::classDS</td>
-<td align="left">2026-10-15T09:32:41Z</td>
+<td align="left">2026-12-16T10:53:24Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2507,7 +3479,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::isValidDS</td>
-<td align="left">2026-10-15T09:32:41Z</td>
+<td align="left">2026-12-16T10:53:24Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2516,7 +3488,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::dimDS</td>
-<td align="left">2026-10-15T09:32:42Z</td>
+<td align="left">2026-12-16T10:53:24Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2525,7 +3497,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::colnamesDS</td>
-<td align="left">2026-10-15T09:32:42Z</td>
+<td align="left">2026-12-16T10:53:24Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2534,7 +3506,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left"></td>
-<td align="left">2026-10-15T09:34:37Z</td>
+<td align="left">2026-12-16T11:25:30Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2543,25 +3515,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T09:34:38Z</td>
-</tr>
-<tr class="even">
-<td align="left">site_b</td>
-<td align="left">CNSIM</td>
-<td align="left">CNSIM1</td>
-<td align="left">read</td>
-<td align="left">dsuser</td>
-<td align="left"></td>
-<td align="left">2026-10-15T09:36:43Z</td>
-</tr>
-<tr class="odd">
-<td align="left">site_b</td>
-<td align="left">CNSIM</td>
-<td align="left">CNSIM1</td>
-<td align="left">read</td>
-<td align="left">dsuser</td>
-<td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T09:36:44Z</td>
+<td align="left">2026-12-16T11:25:30Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2570,7 +3524,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">base::exists</td>
-<td align="left">2026-10-15T09:36:45Z</td>
+<td align="left">2026-12-16T11:25:31Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2579,7 +3533,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::classDS</td>
-<td align="left">2026-10-15T09:36:45Z</td>
+<td align="left">2026-12-16T11:25:32Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2588,7 +3542,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::isValidDS</td>
-<td align="left">2026-10-15T09:36:45Z</td>
+<td align="left">2026-12-16T11:25:32Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2597,7 +3551,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::dimDS</td>
-<td align="left">2026-10-15T09:36:45Z</td>
+<td align="left">2026-12-16T11:25:32Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2606,7 +3560,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::colnamesDS</td>
-<td align="left">2026-10-15T09:36:46Z</td>
+<td align="left">2026-12-16T11:25:32Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2615,7 +3569,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left"></td>
-<td align="left">2026-10-15T09:39:33Z</td>
+<td align="left">2026-12-16T12:49:13Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2624,7 +3578,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T09:39:34Z</td>
+<td align="left">2026-12-16T12:49:14Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2633,7 +3587,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">base::exists</td>
-<td align="left">2026-10-15T09:39:35Z</td>
+<td align="left">2026-12-16T12:49:15Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2642,7 +3596,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::classDS</td>
-<td align="left">2026-10-15T09:39:35Z</td>
+<td align="left">2026-12-16T12:49:15Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2651,7 +3605,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::isValidDS</td>
-<td align="left">2026-10-15T09:39:35Z</td>
+<td align="left">2026-12-16T12:49:16Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2660,7 +3614,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::dimDS</td>
-<td align="left">2026-10-15T09:39:36Z</td>
+<td align="left">2026-12-16T12:49:16Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2669,7 +3623,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::colnamesDS</td>
-<td align="left">2026-10-15T09:39:36Z</td>
+<td align="left">2026-12-16T12:49:16Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2678,7 +3632,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left"></td>
-<td align="left">2026-10-15T09:43:10Z</td>
+<td align="left">2026-12-16T12:50:24Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2687,7 +3641,25 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T09:43:11Z</td>
+<td align="left">2026-12-16T12:50:25Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T12:50:39Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T12:50:40Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2696,7 +3668,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">base::exists</td>
-<td align="left">2026-10-15T09:43:12Z</td>
+<td align="left">2026-12-16T12:50:41Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2705,7 +3677,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::classDS</td>
-<td align="left">2026-10-15T09:43:13Z</td>
+<td align="left">2026-12-16T12:50:41Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2714,7 +3686,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::isValidDS</td>
-<td align="left">2026-10-15T09:43:13Z</td>
+<td align="left">2026-12-16T12:50:41Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2723,7 +3695,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::dimDS</td>
-<td align="left">2026-10-15T09:43:13Z</td>
+<td align="left">2026-12-16T12:50:41Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2732,7 +3704,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::colnamesDS</td>
-<td align="left">2026-10-15T09:43:13Z</td>
+<td align="left">2026-12-16T12:50:41Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2741,7 +3713,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left"></td>
-<td align="left">2026-10-15T09:45:36Z</td>
+<td align="left">2026-12-16T12:50:53Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2750,25 +3722,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T09:45:36Z</td>
-</tr>
-<tr class="odd">
-<td align="left">site_b</td>
-<td align="left">CNSIM</td>
-<td align="left">CNSIM1</td>
-<td align="left">read</td>
-<td align="left">dsuser</td>
-<td align="left"></td>
-<td align="left">2026-10-15T09:47:38Z</td>
-</tr>
-<tr class="even">
-<td align="left">site_b</td>
-<td align="left">CNSIM</td>
-<td align="left">CNSIM1</td>
-<td align="left">read</td>
-<td align="left">dsuser</td>
-<td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T09:47:38Z</td>
+<td align="left">2026-12-16T12:50:53Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2777,7 +3731,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">base::exists</td>
-<td align="left">2026-10-15T09:47:39Z</td>
+<td align="left">2026-12-16T12:50:54Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2786,7 +3740,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::classDS</td>
-<td align="left">2026-10-15T09:47:39Z</td>
+<td align="left">2026-12-16T12:50:55Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2795,7 +3749,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::isValidDS</td>
-<td align="left">2026-10-15T09:47:39Z</td>
+<td align="left">2026-12-16T12:50:55Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2804,7 +3758,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::dimDS</td>
-<td align="left">2026-10-15T09:47:40Z</td>
+<td align="left">2026-12-16T12:50:55Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2813,7 +3767,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::colnamesDS</td>
-<td align="left">2026-10-15T09:47:40Z</td>
+<td align="left">2026-12-16T12:50:55Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2822,7 +3776,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left"></td>
-<td align="left">2026-10-15T09:49:05Z</td>
+<td align="left">2026-12-16T12:54:49Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2831,7 +3785,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">DSI::datashield.assign.table</td>
-<td align="left">2026-10-15T09:49:05Z</td>
+<td align="left">2026-12-16T12:54:50Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2840,7 +3794,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">base::exists</td>
-<td align="left">2026-10-15T09:49:07Z</td>
+<td align="left">2026-12-16T12:54:51Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2849,7 +3803,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::classDS</td>
-<td align="left">2026-10-15T09:49:07Z</td>
+<td align="left">2026-12-16T12:54:52Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2858,7 +3812,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::isValidDS</td>
-<td align="left">2026-10-15T09:49:07Z</td>
+<td align="left">2026-12-16T12:54:52Z</td>
 </tr>
 <tr class="odd">
 <td align="left">site_b</td>
@@ -2867,7 +3821,7 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::dimDS</td>
-<td align="left">2026-10-15T09:49:07Z</td>
+<td align="left">2026-12-16T12:54:52Z</td>
 </tr>
 <tr class="even">
 <td align="left">site_b</td>
@@ -2876,7 +3830,997 @@ report:</p>
 <td align="left">read</td>
 <td align="left">dsuser</td>
 <td align="left">dsBase::colnamesDS</td>
-<td align="left">2026-10-15T09:49:07Z</td>
+<td align="left">2026-12-16T12:54:52Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:06:22Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:06:23Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:06:24Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:06:24Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:06:24Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:06:24Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:06:24Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:10:40Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:10:40Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:10:41Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:10:42Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:10:42Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:10:42Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:10:42Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:11:32Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:11:33Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:11:35Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:11:35Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:11:35Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:11:36Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:11:37Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:11:41Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:11:41Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:11:43Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:11:43Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:11:43Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:11:44Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:11:44Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:11:55Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:11:56Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:11:57Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:11:58Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:11:58Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:11:58Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:11:59Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:12:04Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:12:05Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:12:06Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:12:07Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:12:07Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:12:07Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:12:08Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:12:08Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:12:08Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:12:23Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:12:23Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:12:25Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:12:25Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:12:25Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:12:25Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:12:25Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:12:39Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:12:39Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:12:41Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:12:42Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:12:42Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:12:43Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:12:44Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:12:47Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:12:48Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:12:52Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:12:52Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:13:07Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:13:08Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:13:18Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:13:19Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:13:20Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:13:20Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:13:21Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:13:21Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:13:21Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:13:22Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:13:22Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:13:22Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:13:23Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:13:23Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:13:23Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:13:24Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:13:33Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:13:34Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:13:36Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:13:36Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:13:36Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:13:36Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:13:37Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:13:37Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:13:37Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:13:39Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:13:39Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:13:39Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:13:39Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:13:40Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:14:13Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:14:14Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:14:55Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:14:55Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:15:02Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:15:02Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:15:04Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:15:05Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:15:05Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:15:06Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:15:06Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left"></td>
+<td align="left">2026-12-16T13:15:24Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">DSI::datashield.assign.table</td>
+<td align="left">2026-12-16T13:15:25Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">base::exists</td>
+<td align="left">2026-12-16T13:15:26Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::classDS</td>
+<td align="left">2026-12-16T13:15:27Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::isValidDS</td>
+<td align="left">2026-12-16T13:15:27Z</td>
+</tr>
+<tr class="odd">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::dimDS</td>
+<td align="left">2026-12-16T13:15:27Z</td>
+</tr>
+<tr class="even">
+<td align="left">site_b</td>
+<td align="left">CNSIM</td>
+<td align="left">CNSIM1</td>
+<td align="left">read</td>
+<td align="left">dsuser</td>
+<td align="left">dsBase::colnamesDS</td>
+<td align="left">2026-12-16T13:15:28Z</td>
 </tr>
 </tbody>
 </table>
